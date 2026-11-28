@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "template": {
+    "module": "../templates/card.tsx",
+    "id": "coursepack.Card",
+    "version": "1.0.0",
+    "sha256": "6dcd33450ddb6cbc3fe8129339b26741e0b8d3c72d8174eb2676706deb3420d3"
+  },
+  "formats": [
+    "card"
+  ],
+  "values": {
+    "course": "MLS 210: Machine Learning and Society",
+    "term": "Spring 2027",
+    "by": "Dr. A. Rivera (sample)",
+    "date": "2026-11-29",
+    "note": "Read before the seminar. Anything marked \"no free copy\" is on the course page under Readings.",
+    "style": "APA 7",
+    "counts": {
+      "readings": 11,
+      "free": 3,
+      "accepted": 1,
+      "preprint": 4,
+      "closed": 3,
+      "missing": 0
+    },
+    "weeks": [
+      {
+        "title": "Week 1 · What learning machines do",
+        "items": [
+          {
+            "n": 1,
+            "cite": "LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436–444. https://doi.org/10.1038/nature14539",
+            "title": "Deep learning",
+            "short": "LeCun, Bengio & Hinton (2015)",
+            "access": "preprint",
+            "line": "Free only as a preprint at HAL: the version before peer review, so wording may differ. Cite the published one.",
+            "url": "https://hal.science/hal-04206682",
+            "doi": "https://doi.org/10.1038/nature14539"
+          },
+          {
+            "n": 2,
+            "cite": "Jordan, M. I., & Mitchell, T. M. (2015). Machine learning: Trends, perspectives, and prospects. Science, 349(6245), 255–260. https://doi.org/10.1126/science.aaa8415",
+            "title": "Machine learning: Trends, perspectives, and prospects",
+            "short": "Jordan & Mitchell (2015)",
+            "access": "closed",
+            "line": "No free copy found: students will need the library's access or a copy on the course page.",
+            "doi": "https://doi.org/10.1126/science.aaa8415",
+            "note": "skim the first half"
+          }
+        ]
+      },
+      {
+        "title": "Week 2 · Trees and forests",
+        "items": [
+          {
+            "n": 3,
+            "cite": "Breiman, L. (2001). Random Forests. Machine Learning, 45(1), 5–32. https://doi.org/10.1023/a:1010933404324",
+            "title": "Random Forests",
+            "short": "Breiman (2001)",
+            "access": "free",
+            "line": "Free to read at Repository of Digital Objects for Teaching Research and Cult.",
+            "url": "https://www.ine.es/up/zEkXkJIZ",
+            "doi": "https://doi.org/10.1023/a:1010933404324"
+          }
+        ]
+      },
+      {
+        "title": "Week 3 · Deep networks",
+        "items": [
+          {
+            "n": 4,
+            "cite": "He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep Residual Learning for Image Recognition. 2016 IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 770–778. https://doi.org/10.1109/cvpr.2016.90",
+            "title": "Deep Residual Learning for Image Recognition",
+            "short": "He et al. (2016)",
+            "access": "closed",
+            "line": "No free copy found: students will need the library's access or a copy on the course page.",
+            "doi": "https://doi.org/10.1109/cvpr.2016.90"
+          },
+          {
+            "n": 5,
+            "cite": "Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention Is All You Need (Version 7). arXiv. https://doi.org/10.48550/ARXIV.1706.03762",
+            "title": "Attention Is All You Need",
+            "short": "Vaswani et al. (2017)",
+            "access": "free",
+            "line": "Free to read at neural information processing systems.",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
+            "doi": "https://doi.org/10.48550/arxiv.1706.03762"
+          }
+        ]
+      },
+      {
+        "title": "Week 4 · Games and search",
+        "items": [
+          {
+            "n": 6,
+            "cite": "Silver, D., Huang, A., Maddison, C. J., Guez, A., Sifre, L., van den Driessche, G., Schrittwieser, J., Antonoglou, I., Panneershelvam, V., Lanctot, M., Dieleman, S., Grewe, D., Nham, J., Kalchbrenner, N., Sutskever, I., Lillicrap, T., Leach, M., Kavukcuoglu, K., Graepel, T., & Hassabis, D. (2016). Mastering the game of Go with deep neural networks and tree search. Nature, 529(7587), 484–489. https://doi.org/10.1038/nature16961",
+            "title": "Mastering the game of Go with deep neural networks and tree search",
+            "short": "Silver et al. (2016)",
+            "access": "closed",
+            "line": "No free copy found: students will need the library's access or a copy on the course page.",
+            "doi": "https://doi.org/10.1038/nature16961"
+          }
+        ]
+      },
+      {
+        "title": "Week 5 · When models decide about people",
+        "items": [
+          {
+            "n": 7,
+            "cite": "Obermeyer, Z., Powers, B., Vogeli, C., & Mullainathan, S. (2019). Dissecting racial bias in an algorithm used to manage the health of populations. Science, 366(6464), 447–453. https://doi.org/10.1126/science.aax2342",
+            "title": "Dissecting racial bias in an algorithm used to manage the health of populations",
+            "short": "Obermeyer et al. (2019)",
+            "access": "preprint",
+            "line": "Free only as a preprint at eScholarship (California Digital Library): the version before peer review, so wording may differ. Cite the published one.",
+            "url": "https://escholarship.org/content/qt6h92v832/qt6h92v832.pdf?t=q5l8ac",
+            "doi": "https://doi.org/10.1126/science.aax2342"
+          },
+          {
+            "n": 8,
+            "cite": "Rudin, C. (2019). Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead. Nature Machine Intelligence, 1(5), 206–215. https://doi.org/10.1038/s42256-019-0048-x",
+            "title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
+            "short": "Rudin (2019)",
+            "access": "accepted",
+            "line": "Free as the author's accepted manuscript at arXiv: peer-reviewed, before the publisher's editing and layout, so page numbers differ.",
+            "url": "https://arxiv.org/pdf/1811.10154",
+            "doi": "https://doi.org/10.1038/s42256-019-0048-x"
+          }
+        ]
+      },
+      {
+        "title": "Week 6 · Documenting data and models",
+        "items": [
+          {
+            "n": 9,
+            "cite": "Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., III, H. D., & Crawford, K. (2021). Datasheets for datasets. Communications of the ACM, 64(12), 86–92. https://doi.org/10.1145/3458723",
+            "title": "Datasheets for datasets",
+            "short": "Gebru et al. (2021)",
+            "access": "preprint",
+            "line": "Free only as a preprint at arXiv: the version before peer review, so wording may differ. Cite the published one.",
+            "url": "https://arxiv.org/pdf/1803.09010",
+            "doi": "https://doi.org/10.1145/3458723"
+          },
+          {
+            "n": 10,
+            "cite": "Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., Hutchinson, B., Spitzer, E., Raji, I. D., & Gebru, T. (2019). Model Cards for Model Reporting. Proceedings of the Conference on Fairness, Accountability, and Transparency, 220–229. https://doi.org/10.1145/3287560.3287596",
+            "title": "Model Cards for Model Reporting",
+            "short": "Mitchell et al. (2019)",
+            "access": "preprint",
+            "line": "Free only as a preprint at arXiv: the version before peer review, so wording may differ. Cite the published one.",
+            "url": "https://arxiv.org/pdf/1810.03993",
+            "doi": "https://doi.org/10.1145/3287560.3287596"
+          },
+          {
+            "n": 11,
+            "cite": "Jobin, A., Ienca, M., & Vayena, E. (2019). The global landscape of AI ethics guidelines. Nature Machine Intelligence, 1(9), 389–399. https://doi.org/10.1038/s42256-019-0088-2",
+            "title": "The global landscape of AI ethics guidelines",
+            "short": "Jobin, Ienca & Vayena (2019)",
+            "access": "free",
+            "line": "Free to read at Repository for Publications and Research Data (ETH Zurich).",
+            "url": "https://hdl.handle.net/20.500.11850/375277",
+            "doi": "https://doi.org/10.1038/s42256-019-0088-2",
+            "note": "optional"
+          }
+        ]
+      }
+    ],
+    "card": 5
+  }
+}
